@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelola Ruangan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+        }   
+        fieldset {
+            width: 500px;
+            padding: 20px;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-bottom: 8px;
+        }
+        input[type="text"], textarea, select {
+            width: 300px;
+            padding: 5px;
+        }
+        textarea {
+            height: 60px;
+        }
+        .checkbox-grup {
+            margin-left: 150px;
+        }
+        .button-grup {
+            margin-top: 15px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <legend><b>Kelola Ruangan</b></legend>
+
+        <label>Nama Ruangan:</label>
+        <input type="text" name="nama"><br>
+
+        <label>Kategori :</label>
+         <select name="kategori">
+            <option>Aula</option>
+            <option>Kelas</option>
+            <option>Laboratotium</option>
+         </select><br>
+
+         <label>Deskripsi Ruangan :</label><br>
+         <textarea name="deskripsi" id=""></textarea><br><br>
+
+         <label>Fasilitas Ruangan:</label>
+         <div class="checkbox-grup">
+            <input type="checkbox" name="fasilitas" value="sound">Sound System
+            <input type="checkbox" name="fasilitas" value="projector">Projector
+            <input type="checkbox" name="fasilitas" value="tv">TV
+            <input type="checkbox" name="fasilitas" value="ac">AC
+            <input type="checkbox" name="fasilitas" value="wifi">Wifi
+            <input type="checkbox" name="fasilitas" value="kursi">PS
+            <input type="checkbox" name="fasilitas" value="laptop">Laptop
+         </div><br>
+
+         <label>Lokasi Ruangan :</label>
+         <input type="text" name="lokasi"><br>
+
+         <div class="button-grup">
+            <input type="submit" value="simpan">
+            <input type="reset" name="reset">
+         </div>
+    </fieldset>
+</body>
+</html>
